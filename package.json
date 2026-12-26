@@ -1,0 +1,10 @@
+{
+  "name": "scootnav",
+  "private": true,
+  "scripts": {
+    "bridge": "cd watch && npx zeus bridge",
+    "preview": "cd watch && npx zeus preview",
+    "build": "cd watch && npx zeus build",
+    "test": "cd server/api && npm test"
+  }
+}
